@@ -1,0 +1,6 @@
+{
+  "automatic_actions": ["get_system_status"],
+  "approval_required": [],
+  "blocked_actions": [],
+  "approved_folders": []
+}
